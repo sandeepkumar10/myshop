@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>NexusShop · Modern Store</title>
+  <title>MyShop A Modern Store</title>
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -671,7 +671,7 @@
     <div class="container">
       <div class="logo">
         <i class="fas fa-leaf"></i>
-        Nexus<span>Shop</span>
+        My<span>Shop</span>
       </div>
       <ul class="nav-links">
         <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
@@ -767,7 +767,7 @@
   <footer>
     <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px;align-items:center;">
       <div>
-        <div style="font-weight:700;font-size:1.2rem;color:#064e3b;margin-bottom:4px;"><i class="fas fa-leaf"></i> NexusShop</div>
+        <div style="font-weight:700;font-size:1.2rem;color:#064e3b;margin-bottom:4px;"><i class="fas fa-leaf"></i> MyShop</div>
         <span style="font-size:0.9rem;">© <span id="year"></span> All rights reserved.</span>
       </div>
       <div style="display:flex;gap:24px;">
